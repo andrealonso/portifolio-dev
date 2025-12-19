@@ -1,0 +1,43 @@
+#projetos {
+  padding: 72px 120px 144px 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+#listaCards {
+  width: 1040px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  justify-items: center;
+}
+.cardProjeto {
+  width: 320px;
+  height: 280px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: var(--gray-400);
+  border-radius: 12px;
+  img {
+    width: 100%;
+    height: 156px;
+    border-radius: 8px;
+  }
+  &:hover {
+    outline: 1.5px solid var(--gray-300);
+  }
+}
+.text {
+  display: grid;
+  gap: 8px;
+  h3 {
+    font: var(--tittle-sm);
+    color: var(--gray-100);
+  }
+  p {
+    font: var(--text-sm);
+    color: var(--gray-200);
+  }
+}

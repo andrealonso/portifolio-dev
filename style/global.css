@@ -3,6 +3,10 @@
   padding: 0;
   box-sizing: border-box;
 }
+a {
+  text-decoration: none;
+  color: inherit;
+}
 :root {
   --red: #e3646e;
   --purple: #bb72e9;
@@ -33,4 +37,17 @@ body {
   background-color: var(--gray-500);
   color: var(--gray-100);
   font: var(--text-md);
+}
+.header-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+  h3 {
+    color: var(--red);
+    font: var(--subtittle);
+  }
+  h2 {
+    font: var(--tittle-md);
+  }
 }
