@@ -29,3 +29,8 @@
   --text-md: 400 16px/140% var(--font-family-haven);
   --text-sm: 400 14px/140% var(--font-family-haven);
 }
+body {
+  background-color: var(--gray-500);
+  color: var(--gray-100);
+  font: var(--text-md);
+}
